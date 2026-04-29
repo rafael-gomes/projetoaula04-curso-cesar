@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ReembolsoExpress.Api/ReembolsoExpress.Api.csproj" />
+  <Project Path="ReembolsoExpress.Tests/ReembolsoExpress.Tests.csproj" />
+</Solution>
